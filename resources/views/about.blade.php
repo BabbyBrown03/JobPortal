@@ -1,0 +1,2 @@
+<h1>Tentang Aplikasi Job Portal</h1>
+<p>Aplikasi Job Portal ini dibuat untuk memudahkan pencari kerja dalam menemukan lowongan pekerjaan yang sesuai dengan keahlian dan minat mereka. Selain itu, aplikasi ini juga membantu perusahaan dalam mencari kandidat yang tepat untuk posisi yang dibutuhkan.</p>
